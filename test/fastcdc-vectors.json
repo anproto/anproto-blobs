@@ -1,0 +1,228 @@
+{
+  "chunkerId": "fastcdc-64-256-2048",
+  "seed": "0xA9C0EB47",
+  "gearAlgorithm": "splitmix32",
+  "gearTableSha256": "1ZUin1BNr3zg6aSyZLBkyLRNySCV93rZCgnvKp1jkz8=",
+  "vectors": [
+    {
+      "name": "1 KiB constant 0xAB",
+      "inputLength": 1024,
+      "inputSha256": "RVVVXcaNhywicLqJ7MX28JSBL2U3KzflAHH+UWgDHEk=",
+      "chunkCount": 1,
+      "chunks": [
+        {
+          "size": 1024,
+          "sha256": "RVVVXcaNhywicLqJ7MX28JSBL2U3KzflAHH+UWgDHEk="
+        }
+      ]
+    },
+    {
+      "name": "64 KiB constant 0x55",
+      "inputLength": 65536,
+      "inputSha256": "25iawua0/CPpToKdVyCx7K4G/OYrDjPIYaEM7nUKBYU=",
+      "chunkCount": 1,
+      "chunks": [
+        {
+          "size": 65536,
+          "sha256": "25iawua0/CPpToKdVyCx7K4G/OYrDjPIYaEM7nUKBYU="
+        }
+      ]
+    },
+    {
+      "name": "1 MiB constant 0x00",
+      "inputLength": 1048576,
+      "inputSha256": "MOFJVevxNSJm3C/4Bn5oEEYH51CrudOzZYK4r5Cfy1g=",
+      "chunkCount": 1,
+      "chunks": [
+        {
+          "size": 1048576,
+          "sha256": "MOFJVevxNSJm3C/4Bn5oEEYH51CrudOzZYK4r5Cfy1g="
+        }
+      ]
+    },
+    {
+      "name": "4 MiB SplitMix32 seed 42",
+      "inputLength": 4194304,
+      "inputSha256": "T7O60Lm2QuRoR8v7T5yDh1HpApyV2dvOhAqwS60ZOM0=",
+      "chunkCount": 13,
+      "chunks": [
+        {
+          "size": 496752,
+          "sha256": "e8B5ULfoT7Envy1I6FGu1Zw9WyCMrpecWHbndakVYxM="
+        },
+        {
+          "size": 268974,
+          "sha256": "jxhLEHjUIKJuDZKbgxQcGwroJjwqDoy85cM1v5s7MFM="
+        },
+        {
+          "size": 299211,
+          "sha256": "fOdjomv+yJrB5bD6J8g3dVnmViTBvVbY8Y4XqX2hKEI="
+        },
+        {
+          "size": 315415,
+          "sha256": "ORHZOEtha4IsjUacEClYZL4EFPi9lBg3WCXdd03RV0I="
+        },
+        {
+          "size": 492846,
+          "sha256": "biBzKuPdhSC9AcV5lDim5sBT7k+TNTCY1+5sae04KFg="
+        },
+        {
+          "size": 265728,
+          "sha256": "50g5DKKLlwefU0N9vYaE4wYYypym2kI3lH0hPKkzOfk="
+        },
+        {
+          "size": 226786,
+          "sha256": "DG6+f4SxhEK3zfKiHMzRC6nid8hhQfFiK1AzEMqrPC0="
+        },
+        {
+          "size": 294786,
+          "sha256": "nSY6iZM02B1UoLJMIiKY+vy/NY8tdmEkOGkmkoU0R0k="
+        },
+        {
+          "size": 330074,
+          "sha256": "zqABvzCY+QinqD0l7J8WpVuj1q5vVLgzJbV8z2GPV8w="
+        },
+        {
+          "size": 414199,
+          "sha256": "Ff32Q8XLGaqJqyyx3Wyp0WKzE0UL53dRl1UaSuhlwFI="
+        },
+        {
+          "size": 397464,
+          "sha256": "uMPJ671vpCTkKQ4X1VuVcIJXsg4pE+maiZWY13RhjjA="
+        },
+        {
+          "size": 263902,
+          "sha256": "Qeh+tdtf1VDvv4QNuvhNDb1zBHr8GgIlv3/+yG5rlJg="
+        },
+        {
+          "size": 128167,
+          "sha256": "vFHwvFH3os4WzuQd/VlDwkfWZjuQ5e7tQ6F1XoYXJXA="
+        }
+      ]
+    },
+    {
+      "name": "8 MiB SplitMix32 seed 7",
+      "inputLength": 8388608,
+      "inputSha256": "3pBt1hn0PsWXKRkmes9XIrtJ6WfWYhNR5ZxV8mfribQ=",
+      "chunkCount": 29,
+      "chunks": [
+        {
+          "size": 278625,
+          "sha256": "xgeAB/0O5A/RzUyQHeCwMfKnQKu5PzKxPIKDDXouJ4k="
+        },
+        {
+          "size": 275551,
+          "sha256": "rFejWvYghF6ickhfLtgx9M6KEIwQ12tiGsIu/27j8w0="
+        },
+        {
+          "size": 67559,
+          "sha256": "XTkIXHHf4bRA7Ft+hUh01bfeNs5CyPmaAFgt8cgu1gs="
+        },
+        {
+          "size": 331879,
+          "sha256": "v7n4iGQbvjKAOe8pdMl+uC7YMiGlWa4hchLhknlxsmc="
+        },
+        {
+          "size": 294132,
+          "sha256": "lHqe0r+yc++cPNAY5cmbkEJNii5TBamZDwse7cXs4xo="
+        },
+        {
+          "size": 284823,
+          "sha256": "xwtdjyHT8nKGacheuus4nrG+Ygc+TJ/yHRgnF125BiQ="
+        },
+        {
+          "size": 430952,
+          "sha256": "aMa8SYHZ3H7emfb8Qeod7Uw0JNiyBVeu/UwK9RKB/K4="
+        },
+        {
+          "size": 304371,
+          "sha256": "FJUCb4YOL6yD85EkbADT5r8DQ4aqjvXbAwf+9iLQTuU="
+        },
+        {
+          "size": 317910,
+          "sha256": "jI3uDW3kpVEe+VOdtv6hGyGhs8Ze0UsRu8MRpxK3n3U="
+        },
+        {
+          "size": 313762,
+          "sha256": "/Nr78YjeSJOot0+cOR7LEN3Lx2MMWh37u5u1nJ2MqJU="
+        },
+        {
+          "size": 355592,
+          "sha256": "0cuvCfnjLBLeeJ1vW2UMwYbqHnxprpC03m176TO+HWk="
+        },
+        {
+          "size": 321928,
+          "sha256": "Ic/Kzd6DHdjxtXGRG5PWb2U6UWlIb/635QCA5OhYHOc="
+        },
+        {
+          "size": 342145,
+          "sha256": "JrdzjEuHauySuBBXLpHN8t9ooAZ9f8T/oN5RppAOosY="
+        },
+        {
+          "size": 277131,
+          "sha256": "Df37e204i9k1QrFzAjeKwMD7vjlTmbQskaQmKnfOegY="
+        },
+        {
+          "size": 287428,
+          "sha256": "0QefbtEkoNYwoxLyduJWA8ZHI5ZA+tiaLPzvuzYC7Is="
+        },
+        {
+          "size": 286822,
+          "sha256": "N0rwqqiKPLni0Gvf5k/pLhbqg+0sS+v7uoQPwczolao="
+        },
+        {
+          "size": 135551,
+          "sha256": "KlsaoQOSO1uSAAJ6xiE1WxhHajqsDwnd7KbuBuHfRUE="
+        },
+        {
+          "size": 301490,
+          "sha256": "gAKVl7nCioxicgqmACYFBgG9Jmqw4yDolYa7S06wRjg="
+        },
+        {
+          "size": 331841,
+          "sha256": "6NXaKMLFuMJvfPea+xBVct6yjT2ADMcQg+CXodr2alg="
+        },
+        {
+          "size": 306283,
+          "sha256": "e59RN6fFt/BWyH1zcAR84jkFPDxUmd03TuJckiKyJGY="
+        },
+        {
+          "size": 345594,
+          "sha256": "aXu2mxZsFND65e/rqx9RyiThQqDqWcuaKpNf8j4rn2U="
+        },
+        {
+          "size": 299803,
+          "sha256": "Ez0iXp0rGpcowvpMNfhvlrgKRoltcDkSTs3kmFEo9aU="
+        },
+        {
+          "size": 320364,
+          "sha256": "ZTK2G9Bn4VyYlK9Zmp4vmVB4Slxvy0wOAM1l9IoYZnI="
+        },
+        {
+          "size": 222001,
+          "sha256": "XVyosSCdjXcJI9ff91I4nyU4s6ZcdjMJYwXsph2QN1M="
+        },
+        {
+          "size": 272484,
+          "sha256": "pFRb0aDb6BfkY8n82xuuD0TupQs0T+Z1dEqKbUD+9+U="
+        },
+        {
+          "size": 339822,
+          "sha256": "dwQdC2TTPgkD9QMk4zWGLQwzPdATU5XY9XMQjGBCkxw="
+        },
+        {
+          "size": 330012,
+          "sha256": "0lR+t9K02P02h/KiJxeIKbuvJcP2QOUpkfUbdgAMuVM="
+        },
+        {
+          "size": 268104,
+          "sha256": "+ek4H9B6Tx1X/1nqUiuS+N8yfBqYD1Vlwy5MpajDzMs="
+        },
+        {
+          "size": 144649,
+          "sha256": "TtCTp+9yx48A1JRceCa1wBPPFxfa50JDWM5LteYD4Jg="
+        }
+      ]
+    }
+  ]
+}

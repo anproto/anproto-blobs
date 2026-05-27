@@ -1,0 +1,64 @@
+{
+  "vectors": [
+    {
+      "name": "minimal v1 manifest with chunks",
+      "input": {
+        "type": "blob-manifest",
+        "version": 1,
+        "size": 6,
+        "sha256": "p9LZRMolb6sNQ45U0HkmGytSAPP4r3SoCs9TxN95EpA=",
+        "chunker": "fastcdc-64-256-2048",
+        "chunks": [
+          {
+            "hash": "p9LZRMolb6sNQ45U0HkmGytSAPP4r3SoCs9TxN95EpA=",
+            "size": 6
+          }
+        ]
+      },
+      "canonical": "{\"chunker\":\"fastcdc-64-256-2048\",\"chunks\":[{\"hash\":\"p9LZRMolb6sNQ45U0HkmGytSAPP4r3SoCs9TxN95EpA=\",\"size\":6}],\"sha256\":\"p9LZRMolb6sNQ45U0HkmGytSAPP4r3SoCs9TxN95EpA=\",\"size\":6,\"type\":\"blob-manifest\",\"version\":1}",
+      "manifestHashBase64": "u9KpToRr7AHr0BMNWfHLPX18yBdGlmtcv+j24kjtgU0="
+    },
+    {
+      "name": "multi-chunk manifest, keys in scrambled input order",
+      "input": {
+        "chunks": [
+          {
+            "size": 100,
+            "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa="
+          },
+          {
+            "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb=",
+            "size": 200
+          }
+        ],
+        "version": 1,
+        "type": "blob-manifest",
+        "sha256": "ccccccccccccccccccccccccccccccccccccccccccc=",
+        "size": 300,
+        "chunker": "fastcdc-64-256-2048"
+      },
+      "canonical": "{\"chunker\":\"fastcdc-64-256-2048\",\"chunks\":[{\"hash\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa=\",\"size\":100},{\"hash\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb=\",\"size\":200}],\"sha256\":\"ccccccccccccccccccccccccccccccccccccccccccc=\",\"size\":300,\"type\":\"blob-manifest\",\"version\":1}",
+      "manifestHashBase64": "Xjoo4usAtQWPi96qzlLwJe81rtVFoUl07SWiRRzbYms="
+    },
+    {
+      "name": "derivedFrom manifest",
+      "input": {
+        "type": "blob-manifest",
+        "version": 1,
+        "size": 1024,
+        "sha256": "ddddddddddddddddddddddddddddddddddddddddddd=",
+        "chunker": "fastcdc-64-256-2048",
+        "derivedFrom": {
+          "source": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee=",
+          "op": "fffffffffffffffffffffffffffffffffffffffffff=",
+          "params": {
+            "width": 256,
+            "height": 256
+          }
+        }
+      },
+      "canonical": "{\"chunker\":\"fastcdc-64-256-2048\",\"derivedFrom\":{\"op\":\"fffffffffffffffffffffffffffffffffffffffffff=\",\"params\":{\"height\":256,\"width\":256},\"source\":\"eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee=\"},\"sha256\":\"ddddddddddddddddddddddddddddddddddddddddddd=\",\"size\":1024,\"type\":\"blob-manifest\",\"version\":1}",
+      "manifestHashBase64": "I5XuwohwvDS/j+OrQk5V1MGom7+nnYs0MQRqn92UVi0="
+    }
+  ]
+}

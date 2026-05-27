@@ -1,0 +1,18 @@
+{
+  "name": "anproto-blobs",
+  "version": "0.0.0",
+  "description": "Authenticated non-networked bytes for the ANProto stack.",
+  "type": "module",
+  "exports": {
+    "./blobs": "./blobs.js",
+    "./cachekv": "./cachekv.js",
+    "./memkv": "./memkv.js",
+    "./hash": "./hash.js",
+    "./chunker": "./chunker.js",
+    "./manifest": "./manifest.js"
+  },
+  "scripts": {
+    "test": "node --test 'test/*.test.js'"
+  },
+  "license": "MIT"
+}
