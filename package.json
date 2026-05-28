@@ -7,6 +7,9 @@
     "./blobs": "./blobs.js",
     "./cachekv": "./cachekv.js",
     "./memkv": "./memkv.js",
+    "./memTransport": "./memTransport.js",
+    "./wsTransport": "./wsTransport.js",
+    "./fsStorage": "./fsStorage.js",
     "./hash": "./hash.js",
     "./chunker": "./chunker.js",
     "./manifest": "./manifest.js"
